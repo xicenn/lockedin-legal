@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Support — LockedIn</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Support and contact information for the LockedIn iOS productivity coaching app.">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --muted: #6b6b6b;
+  --accent: #ff6b35;
+  --border: #e6e6e6;
+  --card: #f7f7f7;
+  --todo-bg: rgba(255, 107, 53, 0.15);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f0f10;
+    --fg: #f3f3f3;
+    --muted: #9a9a9a;
+    --accent: #ff8a5b;
+    --border: #2a2a2a;
+    --card: #181819;
+    --todo-bg: rgba(255, 138, 91, 0.18);
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--fg);
+  background: var(--bg);
+  -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 24px 20px 64px; }
+header { border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 24px; }
+header h1 { font-size: 28px; margin: 0 0 4px; letter-spacing: -0.01em; }
+header .meta { color: var(--muted); font-size: 13px; }
+nav { display: flex; flex-wrap: wrap; gap: 12px; margin: 12px 0 0; font-size: 14px; }
+nav a { color: var(--accent); text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+nav a[aria-current="page"] { color: var(--muted); pointer-events: none; }
+h2 { font-size: 20px; margin: 32px 0 12px; letter-spacing: -0.005em; }
+h3 { font-size: 17px; margin: 20px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+ul, ol { padding-left: 22px; }
+li { margin-bottom: 4px; }
+a { color: var(--accent); }
+strong { font-weight: 600; }
+.todo {
+  background: var(--todo-bg);
+  color: var(--accent);
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+  font-size: 14px;
+}
+.email-block {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+  margin: 16px 0 24px;
+  font-size: 18px;
+}
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Support</h1>
+    <div class="meta">LockedIn iOS app</div>
+    <nav>
+      <a href="index.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a aria-current="page">Support</a>
+    </nav>
+  </header>
+
+  <p>Need help with LockedIn? You can reach us by email.</p>
+
+  <div class="email-block">
+    <strong>Email:</strong> <a href="mailto:lockedin.support@proton.me">lockedin.support@proton.me</a>
+  </div>
+
+  <h2>Before you write in</h2>
+  <p>A few common questions you can answer yourself first.</p>
+
+  <h3>"My notifications aren't appearing."</h3>
+  <ul>
+    <li>Open iOS Settings → Notifications → LockedIn — confirm that notifications are allowed.</li>
+    <li>Inside LockedIn, open Settings → NOTIFICATIONS and check that Morning Kick / Evening Roast are toggled on.</li>
+    <li>Make sure your iPhone is not in Do Not Disturb or a Focus mode at the scheduled time.</li>
+  </ul>
+
+  <h3>"The AI coach isn't responding."</h3>
+  <ul>
+    <li>The coach needs internet connectivity. Check that Wi-Fi or cellular is working.</li>
+    <li>If the coach is temporarily unavailable, you can keep using the local habit, plan, and streak features without it.</li>
+  </ul>
+
+  <h3>"How do I erase my data?"</h3>
+  <ul>
+    <li>Inside LockedIn: Settings → DATA → Delete All Data (two-tap confirmation). This wipes all local habits, plans, chat history, streaks, and preferences, and returns you to onboarding.</li>
+    <li>Or simply uninstall LockedIn from your iPhone — that removes everything stored by the app.</li>
+  </ul>
+
+  <h3>"I want to report something the AI said."</h3>
+  <ul>
+    <li>Long-press the AI message in the chat. A menu will appear. Tap <strong>Report Content</strong>. Your email client will open with the message details pre-filled — just send it to us.</li>
+  </ul>
+
+  <h2>When you write in, please include</h2>
+  <ul>
+    <li>A short description of the issue.</li>
+    <li>Your iOS version (iOS Settings → General → About → iOS Version).</li>
+    <li>Your iPhone model.</li>
+    <li>The LockedIn version (Settings → ABOUT → About Locked In).</li>
+    <li>If the issue is reproducible, the steps to reproduce.</li>
+    <li>If the issue is privacy-related, please mark the subject line accordingly so we can prioritise it.</li>
+  </ul>
+
+  <h2>Response time</h2>
+  <p>We answer support email on a best-effort basis. Please allow up to a few business days for a reply.</p>
+
+  <footer>© LockedIn. This Support page applies to the LockedIn iOS app.</footer>
+</div>
+</body>
+</html>

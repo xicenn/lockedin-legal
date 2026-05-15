@@ -1,196 +1,158 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LockedIn - Privacy Policy</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #000; color: #e0e0e0; line-height: 1.7; padding: 20px; }
-        .container { max-width: 720px; margin: 0 auto; padding: 40px 20px; }
-        h1 { color: #fff; font-size: 28px; margin-bottom: 8px; }
-        h2 { color: #00D9FF; font-size: 20px; margin-top: 32px; margin-bottom: 12px; }
-        h3 { color: #ccc; font-size: 16px; margin-top: 16px; margin-bottom: 8px; }
-        p, li { font-size: 15px; margin-bottom: 10px; color: #b0b0b0; }
-        ul { padding-left: 20px; }
-        li { margin-bottom: 6px; }
-        .date { color: #666; font-size: 13px; margin-bottom: 30px; }
-        a { color: #00D9FF; text-decoration: none; }
-        strong { color: #fff; }
-        table { width: 100%; border-collapse: collapse; margin: 16px 0; }
-        th, td { text-align: left; padding: 10px 12px; border: 1px solid #333; font-size: 14px; }
-        th { background: #111; color: #00D9FF; }
-        td { color: #b0b0b0; }
-    </style>
+<meta charset="utf-8">
+<title>Privacy Policy — LockedIn</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Privacy Policy for the LockedIn iOS productivity coaching app.">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --muted: #6b6b6b;
+  --accent: #ff6b35;
+  --border: #e6e6e6;
+  --card: #f7f7f7;
+  --todo-bg: rgba(255, 107, 53, 0.15);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f0f10;
+    --fg: #f3f3f3;
+    --muted: #9a9a9a;
+    --accent: #ff8a5b;
+    --border: #2a2a2a;
+    --card: #181819;
+    --todo-bg: rgba(255, 138, 91, 0.18);
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--fg);
+  background: var(--bg);
+  -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 24px 20px 64px; }
+header { border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 24px; }
+header h1 { font-size: 28px; margin: 0 0 4px; letter-spacing: -0.01em; }
+header .meta { color: var(--muted); font-size: 13px; }
+nav { display: flex; flex-wrap: wrap; gap: 12px; margin: 12px 0 0; font-size: 14px; }
+nav a { color: var(--accent); text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+nav a[aria-current="page"] { color: var(--muted); pointer-events: none; }
+h2 { font-size: 20px; margin: 32px 0 12px; letter-spacing: -0.005em; }
+h3 { font-size: 17px; margin: 20px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+ul, ol { padding-left: 22px; }
+li { margin-bottom: 4px; }
+a { color: var(--accent); }
+strong { font-weight: 600; }
+.todo {
+  background: var(--todo-bg);
+  color: var(--accent);
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+  font-size: 14px;
+}
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+</style>
 </head>
 <body>
-    <div class="container">
-        <h1>Privacy Policy</h1>
-        <p class="date">Effective Date: April 3, 2026 &nbsp;|&nbsp; Last Updated: April 3, 2026</p>
+<div class="wrap">
+  <header>
+    <h1>Privacy Policy</h1>
+    <div class="meta">LockedIn iOS app · Effective 2026-05-15</div>
+    <nav>
+      <a aria-current="page">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
 
-        <p>Prozrv ("we", "us", or "our") operates the LockedIn mobile application (the "App"). This Privacy Policy describes how we collect, use, disclose, and protect your personal information when you use our App, in compliance with applicable laws including the California Consumer Privacy Act (CCPA/CPRA), the General Data Protection Regulation (GDPR), and Apple's App Store Guidelines.</p>
+  <p>LockedIn ("the app", "we") is a productivity and habit-coaching iOS app. This page explains what data the app handles and how. The short version: <strong>almost everything stays on your device.</strong></p>
 
-        <p>By using the App, you agree to the collection and use of information in accordance with this policy. If you do not agree, please do not use the App.</p>
+  <h2>Who runs LockedIn</h2>
+  <p>LockedIn is operated by the developer of the app. For privacy questions, contact us at <a href="mailto:lockedin.support@proton.me">lockedin.support@proton.me</a>.</p>
 
-        <h2>1. Information We Collect</h2>
+  <h2>No account, no login</h2>
+  <p>LockedIn has no user-account system. You don't sign up, you don't log in, you don't give us an email address. There is no profile of you on any server we run.</p>
 
-        <h3>1.1 Information You Provide</h3>
-        <table>
-            <tr><th>Data Type</th><th>Details</th><th>Purpose</th></tr>
-            <tr><td>Apple ID Credentials</td><td>Name and email address (or Apple relay email) via Sign in with Apple</td><td>Account creation and authentication</td></tr>
-            <tr><td>Chat Messages</td><td>Messages you send to the AI coach</td><td>Generating AI coaching responses</td></tr>
-            <tr><td>Plans & Habits</td><td>Tasks, schedules, and habits you create</td><td>Core app functionality</td></tr>
-        </table>
+  <h2>Data stored on your device</h2>
+  <p>The following data is stored locally on your iPhone using Apple's SwiftData and an iOS App Group container. It does not leave your device unless you explicitly type it into the in-app AI chat:</p>
+  <ul>
+    <li>Habits you create (name, icon, schedule).</li>
+    <li>Habit completions, streaks, and totals.</li>
+    <li>Plans / tasks you schedule.</li>
+    <li>Chat messages with the in-app AI coach (your messages and the coach's replies).</li>
+    <li>Your chosen coach intensity (Tough / Savage / Brutal).</li>
+    <li>Notification preferences (which reminders you enabled, at what times).</li>
+    <li>App-state preferences (which list view mode you prefer, onboarding completion, etc.).</li>
+  </ul>
+  <p>You can erase all of the above at any time inside the app: <strong>Settings → DATA → Delete All Data</strong> (two-tap confirmation). The data is removed from local storage and all scheduled notifications are cancelled.</p>
 
-        <h3>1.2 Information Collected Automatically</h3>
-        <table>
-            <tr><th>Data Type</th><th>Details</th><th>Purpose</th></tr>
-            <tr><td>Usage Analytics</td><td>Feature usage, app opens, screen views, interaction patterns (via PostHog)</td><td>App improvement and product analytics</td></tr>
-            <tr><td>Device Information</td><td>Device model, OS version, app version</td><td>Bug fixing and compatibility</td></tr>
-            <tr><td>Subscription Status</td><td>Active/expired subscription state (via RevenueCat)</td><td>Entitlement management</td></tr>
-        </table>
+  <h2>Data sent to a server</h2>
+  <p>When you send a message to the in-app AI coach, the following is transmitted over HTTPS to our backend:</p>
+  <ul>
+    <li>The text of your message.</li>
+    <li>Recent conversation context: the previous chat history of the current thread, up to 20 messages.</li>
+    <li>Lightweight context so the coach can respond meaningfully: your current streak, today's habits and completion count, missed habits, your chosen coach intensity, today's plans, this week's plans, the time of day.</li>
+  </ul>
+  <p>This data is needed for the AI coach to produce a useful, personalised reply. <strong>It is not stored on our backend.</strong> The backend is a stateless Supabase Edge Function: it forwards your request to a third-party AI provider, streams the reply back, and does not retain the message after the response is delivered.</p>
 
-        <h3>1.3 Information We Do NOT Collect</h3>
-        <ul>
-            <li>Location data (GPS)</li>
-            <li>Contacts or address book</li>
-            <li>Photos, camera data, or media library</li>
-            <li>Health or fitness data</li>
-            <li>Payment card numbers or banking details (handled by Apple)</li>
-            <li>Audio recordings (voice input is processed by Apple's Speech framework and never stored)</li>
-            <li>Browsing history or advertising identifiers</li>
-        </ul>
+  <h2>Third-party services used to deliver AI replies</h2>
+  <p>To produce AI responses, the backend uses these services. None of them receive a user identifier from LockedIn — only the message content and the lightweight context listed above.</p>
+  <ul>
+    <li><strong>Supabase</strong> — hosts the stateless Edge Function that proxies your request. Supabase may log standard request metadata (timestamps, IPs) as part of normal infrastructure operations. See <a href="https://supabase.com/privacy">supabase.com/privacy</a>.</li>
+    <li><strong>OpenRouter</strong> — the AI gateway used to route the request. See <a href="https://openrouter.ai/privacy">openrouter.ai/privacy</a>.</li>
+    <li><strong>Anthropic</strong> — the underlying AI-model provider (Claude). See <a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a>.</li>
+  </ul>
+  <p>For the daily motivational notification text (Morning Kick / Evening Roast), the app's backend also calls Anthropic directly to generate a short notification message. The same principle applies: lightweight context only, no user identifier, not stored on our backend.</p>
 
-        <h2>2. How We Use Your Information</h2>
-        <ul>
-            <li><strong>Provide core features:</strong> AI coaching, plan management, habit tracking, and achievement system</li>
-            <li><strong>Process AI requests:</strong> Your chat messages are sent to our secure server to generate AI coaching responses</li>
-            <li><strong>Manage subscriptions:</strong> Verify premium entitlements through RevenueCat</li>
-            <li><strong>Send notifications:</strong> Plan reminders and motivational messages (only with your explicit permission)</li>
-            <li><strong>Improve the App:</strong> Anonymous analytics help us understand which features are most valuable</li>
-            <li><strong>Provide customer support:</strong> Respond to your inquiries via email</li>
-        </ul>
+  <h2>What we do NOT collect</h2>
+  <ul>
+    <li>No analytics SDKs of any kind.</li>
+    <li>No advertising identifiers, no IDFA, no App Tracking Transparency prompts.</li>
+    <li>No location, microphone, camera, contacts, calendar, photos, HealthKit, Bluetooth, or motion data.</li>
+    <li>No third-party tracking pixels or ad networks.</li>
+    <li>No selling of personal data to anyone, for any purpose.</li>
+    <li>No remote push notifications — notifications are scheduled locally on your iPhone.</li>
+  </ul>
 
-        <h2>3. AI Chat & Data Processing</h2>
-        <p>When you send a message to the AI coach:</p>
-        <ul>
-            <li>Your message is transmitted via HTTPS to our secure server (Supabase Edge Functions)</li>
-            <li>The server forwards the message to an AI language model (via OpenRouter) to generate a response</li>
-            <li>The AI response is streamed back to your device</li>
-            <li><strong>We do not permanently store your chat messages on our servers.</strong> Messages are processed in real-time and not retained after the response is delivered</li>
-            <li>All chat history is stored <strong>locally on your device only</strong></li>
-        </ul>
+  <h2>iOS permissions the app may request</h2>
+  <ul>
+    <li><strong>Local notifications</strong> — to deliver the daily Morning Kick, Evening Roast, plan reminders, and habit reminders. You can decline this during onboarding and continue using the app, and you can change it at any time in iOS Settings → Notifications → LockedIn.</li>
+  </ul>
+  <p>No other system permissions are requested.</p>
 
-        <h2>4. Data Storage & Retention</h2>
-        <p>Your personal data (plans, habits, achievements, chat history) is stored <strong>exclusively on your device</strong> using Apple's SwiftData framework and protected by your device's built-in encryption.</p>
-        <ul>
-            <li><strong>Local data:</strong> Retained until you delete the App or clear app data. Deletion is immediate and permanent.</li>
-            <li><strong>Analytics data:</strong> Retained by PostHog for up to 12 months, then automatically deleted.</li>
-            <li><strong>Subscription data:</strong> Managed by RevenueCat per their data retention policy.</li>
-            <li><strong>Server-side:</strong> We do not maintain a database of your personal content.</li>
-        </ul>
+  <h2>Children's privacy</h2>
+  <p>LockedIn is not directed at children under 13. We do not knowingly collect personal information from children. If you believe a child has used the app, you can erase all local data via Settings → DATA → Delete All Data.</p>
 
-        <h2>5. Third-Party Services</h2>
-        <p>We use the following third-party services, each with their own privacy policies:</p>
-        <table>
-            <tr><th>Service</th><th>Purpose</th><th>Data Shared</th><th>Privacy Policy</th></tr>
-            <tr><td>Apple Sign-In</td><td>Authentication</td><td>Name, email</td><td><a href="https://www.apple.com/legal/privacy/">apple.com/privacy</a></td></tr>
-            <tr><td>RevenueCat</td><td>Subscription management</td><td>Anonymous user ID, purchase status</td><td><a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a></td></tr>
-            <tr><td>PostHog</td><td>Product analytics</td><td>Anonymous usage events, device info</td><td><a href="https://posthog.com/privacy">posthog.com/privacy</a></td></tr>
-            <tr><td>Supabase</td><td>AI chat processing</td><td>Chat messages (not stored)</td><td><a href="https://supabase.com/privacy">supabase.com/privacy</a></td></tr>
-            <tr><td>OpenRouter</td><td>AI model provider</td><td>Chat messages (not stored)</td><td><a href="https://openrouter.ai/privacy">openrouter.ai/privacy</a></td></tr>
-        </table>
+  <h2>Security</h2>
+  <p>Data on your device is protected by iOS device-level encryption when the device is locked. Network requests to the backend use HTTPS / TLS. We follow standard industry practice for transit security and rely on Supabase, OpenRouter, and Anthropic for their respective platform-level security guarantees.</p>
 
-        <h2>6. Voice Input & Speech Recognition</h2>
-        <p>The App offers optional voice-to-text input powered by Apple's Speech Recognition framework (SFSpeechRecognizer).</p>
-        <ul>
-            <li>Audio is processed by Apple's on-device or server-based speech recognition engine</li>
-            <li><strong>We never record, store, or transmit your audio data</strong></li>
-            <li>The resulting text is used solely as input for the chat or plan creation features</li>
-            <li>Microphone access requires your explicit permission and can be revoked at any time in Settings</li>
-        </ul>
+  <h2>Your choices</h2>
+  <ul>
+    <li><strong>Delete All Data</strong> — Settings → DATA → Delete All Data. Wipes all local data and returns you to onboarding.</li>
+    <li><strong>Uninstall</strong> — removing LockedIn from your iPhone removes all locally stored data permanently.</li>
+    <li><strong>Notifications</strong> — disable in iOS Settings → Notifications → LockedIn.</li>
+    <li><strong>Stop using AI chat</strong> — simply do not send messages. The app keeps working as a local habit / plan / streak tracker without sending anything to the backend.</li>
+  </ul>
 
-        <h2>7. Notifications</h2>
-        <p>With your explicit permission, the App sends local notifications for:</p>
-        <ul>
-            <li>Plan start/end reminders</li>
-            <li>Daily motivational messages</li>
-            <li>Overdue plan alerts</li>
-        </ul>
-        <p>You can disable notifications at any time in your device Settings > LockedIn > Notifications.</p>
+  <h2>Changes to this policy</h2>
+  <p>If we update this policy, we'll change the "Effective" date at the top. Material changes will also be noted in the App Review notes for the next version of the app on the App Store.</p>
 
-        <h2>8. Data Sharing & Disclosure</h2>
-        <p>We do <strong>not</strong>:</p>
-        <ul>
-            <li>Sell your personal information to third parties</li>
-            <li>Share your data for advertising or marketing purposes</li>
-            <li>Use your data for cross-app tracking</li>
-            <li>Share your chat messages with anyone other than the AI processing service</li>
-        </ul>
-        <p>We may disclose information only if required by law, court order, or to protect the safety of our users.</p>
+  <h2>Contact</h2>
+  <p>Email: <a href="mailto:lockedin.support@proton.me">lockedin.support@proton.me</a></p>
 
-        <h2>9. Your Rights & Choices</h2>
-
-        <h3>All Users</h3>
-        <ul>
-            <li><strong>Access:</strong> All your data is visible within the App</li>
-            <li><strong>Deletion:</strong> Delete all data by uninstalling the App. Data removal is immediate and permanent</li>
-            <li><strong>Opt-out of analytics:</strong> Contact us to request removal of your analytics data</li>
-            <li><strong>Manage permissions:</strong> Control microphone, notifications, and speech recognition access in device Settings</li>
-        </ul>
-
-        <h3>California Residents (CCPA/CPRA)</h3>
-        <p>Under the California Consumer Privacy Act, as amended by the California Privacy Rights Act, you have the right to:</p>
-        <ul>
-            <li>Know what personal information we collect and how it is used</li>
-            <li>Request deletion of your personal information</li>
-            <li>Opt-out of the sale of personal information (we do not sell your data)</li>
-            <li>Non-discrimination for exercising your privacy rights</li>
-        </ul>
-        <p>To exercise these rights, contact us at the email below.</p>
-
-        <h3>European Users (GDPR)</h3>
-        <p>If you are in the European Economic Area (EEA) or United Kingdom, you have additional rights under GDPR:</p>
-        <ul>
-            <li><strong>Legal basis:</strong> We process data based on your consent (Sign-In, notifications) and legitimate interest (analytics, app functionality)</li>
-            <li><strong>Data portability:</strong> Request a copy of your data in a structured format</li>
-            <li><strong>Right to object:</strong> Object to processing based on legitimate interest</li>
-            <li><strong>Right to erasure:</strong> Request deletion of your data</li>
-            <li><strong>Supervisory authority:</strong> File a complaint with your local data protection authority</li>
-        </ul>
-        <p>To exercise these rights, contact us at the email below.</p>
-
-        <h2>10. Children's Privacy</h2>
-        <p>LockedIn is not intended for children under the age of 13 (or 16 in the EEA). We do not knowingly collect personal information from children. If we learn that we have collected information from a child under these ages, we will take steps to delete it promptly. If you believe a child has provided us with personal information, please contact us.</p>
-
-        <h2>11. Security</h2>
-        <p>We implement appropriate technical and organizational measures to protect your data:</p>
-        <ul>
-            <li>All network communications use HTTPS/TLS encryption</li>
-            <li>Local data is protected by Apple's device-level encryption</li>
-            <li>API keys use Row Level Security (RLS) on our backend</li>
-            <li>We do not store sensitive data on our servers</li>
-        </ul>
-        <p>While no method of electronic transmission is 100% secure, we strive to use commercially acceptable means to protect your personal information.</p>
-
-        <h2>12. International Data Transfers</h2>
-        <p>Your data may be processed in the United States where our servers are located. By using the App, you consent to the transfer of your information to the United States. We ensure appropriate safeguards are in place for any international data transfers.</p>
-
-        <h2>13. Changes to This Policy</h2>
-        <p>We may update this Privacy Policy periodically. We will notify you of material changes by:</p>
-        <ul>
-            <li>Updating the "Last Updated" date at the top of this page</li>
-            <li>Posting a notice within the App for significant changes</li>
-        </ul>
-        <p>Your continued use of the App after changes constitutes acceptance of the updated policy.</p>
-
-        <h2>14. Contact Us</h2>
-        <p>If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:</p>
-        <p><strong>Email:</strong> <a href="mailto:lockedin.support@proton.me">lockedin.support@proton.me</a></p>
-        <p>We will respond to all legitimate requests within 30 days.</p>
-
-        <br>
-        <p style="color: #444; font-size: 12px; border-top: 1px solid #222; padding-top: 16px;">LockedIn is developed by Prozrv. Apple, App Store, and Sign in with Apple are trademarks of Apple Inc.</p>
-    </div>
+  <footer>© LockedIn. This Privacy Policy applies to the LockedIn iOS app.</footer>
+</div>
 </body>
 </html>

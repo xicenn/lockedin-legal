@@ -1,104 +1,151 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LockedIn - Terms of Use</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #000; color: #e0e0e0; line-height: 1.7; padding: 20px; }
-        .container { max-width: 720px; margin: 0 auto; padding: 40px 20px; }
-        h1 { color: #fff; font-size: 28px; margin-bottom: 8px; }
-        h2 { color: #00D9FF; font-size: 20px; margin-top: 32px; margin-bottom: 12px; }
-        p, li { font-size: 15px; margin-bottom: 10px; color: #b0b0b0; }
-        ul { padding-left: 20px; }
-        li { margin-bottom: 6px; }
-        .date { color: #666; font-size: 13px; margin-bottom: 30px; }
-        a { color: #00D9FF; text-decoration: none; }
-        strong { color: #fff; }
-    </style>
+<meta charset="utf-8">
+<title>Terms of Service — LockedIn</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Terms of Service for the LockedIn iOS productivity coaching app.">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --muted: #6b6b6b;
+  --accent: #ff6b35;
+  --border: #e6e6e6;
+  --card: #f7f7f7;
+  --todo-bg: rgba(255, 107, 53, 0.15);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f0f10;
+    --fg: #f3f3f3;
+    --muted: #9a9a9a;
+    --accent: #ff8a5b;
+    --border: #2a2a2a;
+    --card: #181819;
+    --todo-bg: rgba(255, 138, 91, 0.18);
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--fg);
+  background: var(--bg);
+  -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 24px 20px 64px; }
+header { border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 24px; }
+header h1 { font-size: 28px; margin: 0 0 4px; letter-spacing: -0.01em; }
+header .meta { color: var(--muted); font-size: 13px; }
+nav { display: flex; flex-wrap: wrap; gap: 12px; margin: 12px 0 0; font-size: 14px; }
+nav a { color: var(--accent); text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+nav a[aria-current="page"] { color: var(--muted); pointer-events: none; }
+h2 { font-size: 20px; margin: 32px 0 12px; letter-spacing: -0.005em; }
+h3 { font-size: 17px; margin: 20px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+ul, ol { padding-left: 22px; }
+li { margin-bottom: 4px; }
+a { color: var(--accent); }
+strong { font-weight: 600; }
+.todo {
+  background: var(--todo-bg);
+  color: var(--accent);
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+  font-size: 14px;
+}
+.callout {
+  border-left: 3px solid var(--accent);
+  background: var(--card);
+  padding: 12px 16px;
+  margin: 16px 0;
+  border-radius: 0 6px 6px 0;
+}
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+</style>
 </head>
 <body>
-    <div class="container">
-        <h1>Terms of Use</h1>
-        <p class="date">Effective Date: April 6, 2026 &nbsp;|&nbsp; Last Updated: April 6, 2026</p>
+<div class="wrap">
+  <header>
+    <h1>Terms of Service</h1>
+    <div class="meta">LockedIn iOS app · Effective 2026-05-15</div>
+    <nav>
+      <a href="index.html">Privacy</a>
+      <a aria-current="page">Terms</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
 
-        <h2>1. Acceptance of Terms</h2>
-        <p>By downloading, installing, or using LockedIn ("the App"), you agree to be bound by these Terms of Use. If you do not agree to these terms, do not use the App.</p>
+  <p>By installing or using LockedIn ("the app", "Service") you agree to these Terms. If you do not agree, do not use the app.</p>
 
-        <h2>2. Description of Service</h2>
-        <p>LockedIn is an AI-powered productivity and life coaching application. The App provides automated planning, habit tracking, motivational coaching, and related features. The AI coach provides general motivational guidance and is <strong>not a substitute</strong> for professional medical, psychological, or financial advice.</p>
+  <h2>1. What LockedIn is</h2>
+  <p>LockedIn is a productivity, habit-tracking, and motivational coaching application for iOS. It includes an in-app AI coach that responds to your text messages with productivity advice, motivational language, and the ability to create or modify habits and plans inside the app on your behalf.</p>
 
-        <h2>3. Eligibility</h2>
-        <p>You must be at least 13 years old to use the App. If you are under 18, you must have parental or guardian consent. By using the App, you represent that you meet these requirements.</p>
+  <h2>2. What LockedIn is NOT</h2>
+  <p>LockedIn is <strong>not</strong> any of the following:</p>
+  <ul>
+    <li>A medical, mental-health, psychiatric, or psychological service.</li>
+    <li>A substitute for therapy, counselling, professional medical advice, diagnosis, or treatment.</li>
+    <li>A crisis hotline or emergency service.</li>
+    <li>A licensed coach, therapist, doctor, dietitian, lawyer, financial adviser, or any other licensed professional.</li>
+  </ul>
+  <div class="callout">
+    <p style="margin: 0;"><strong>Emergencies:</strong> Do not use LockedIn in an emergency. If you are in immediate crisis or danger, contact your local emergency services. In the United States you can call or text <strong>988</strong> for the Suicide &amp; Crisis Lifeline.</p>
+  </div>
 
-        <h2>4. User Accounts</h2>
-        <p>The App may require authentication via Apple Sign-In. You are responsible for maintaining the security of your account and agree to notify us immediately of any unauthorized use.</p>
+  <h2>3. The AI coach</h2>
+  <p>The in-app AI coach is a large-language-model-based assistant. It is intentionally direct and may use confrontational or strongly motivational language depending on the intensity level you choose during onboarding: <strong>Tough</strong>, <strong>Savage</strong>, or <strong>Brutal</strong>. You can change the intensity level or stop using the chat at any time in Settings.</p>
+  <p>Important notes about the AI:</p>
+  <ul>
+    <li><strong>It may be wrong.</strong> AI-generated responses can be inaccurate, incomplete, out of date, or inappropriate. Treat all AI output as opinion, not fact.</li>
+    <li><strong>It is not advice from a professional.</strong> Do not rely on the AI for medical, psychological, legal, financial, or safety decisions.</li>
+    <li><strong>It can create or edit data inside the app.</strong> When you ask the coach to add a habit or plan, the coach may make those changes locally on your device. You can review, edit, or delete anything it created.</li>
+    <li><strong>It does not remember you outside the app.</strong> The backend that delivers the AI reply is stateless. There is no profile or memory of you stored on any server we run.</li>
+    <li><strong>You can report content.</strong> Long-press any AI message inside the chat to open a "Report Content" option that emails our support address with the message you want to flag.</li>
+  </ul>
 
-        <h2>5. Subscriptions and Payments</h2>
-        <p>LockedIn may offer free and premium subscription tiers in future updates. When available, premium subscriptions will be billed through Apple's App Store and subject to Apple's terms and conditions for in-app purchases.</p>
-        <ul>
-            <li>Payment will be charged to your Apple ID account at confirmation of purchase.</li>
-            <li>Subscriptions automatically renew unless canceled at least 24 hours before the end of the current period.</li>
-            <li>You can manage and cancel subscriptions in your Apple ID account settings.</li>
-            <li>No refunds are provided for partial subscription periods, except as required by applicable law.</li>
-        </ul>
+  <h2>4. No emergency use</h2>
+  <p>LockedIn is not designed for emergencies. Do not rely on the app in any situation where delay, error, or unavailability could harm you or someone else. If you are experiencing a mental-health crisis, thoughts of self-harm, an abusive situation, or a medical emergency, contact your local emergency services or a qualified professional immediately.</p>
 
-        <h2>6. AI Coaching Disclaimer</h2>
-        <p>The AI coach provides motivational and productivity guidance only. It is <strong>NOT</strong> a licensed therapist, medical professional, financial advisor, or legal counsel.</p>
-        <ul>
-            <li>Do not rely on the AI for medical, psychological, or emergency decisions.</li>
-            <li>The coaching style is intentionally direct and challenging. By selecting your intensity level, you consent to the communication style.</li>
-            <li>AI responses are generated and may occasionally be inaccurate or inappropriate. Use your own judgment.</li>
-            <li>If you are experiencing a mental health crisis, please contact a qualified professional or emergency services immediately.</li>
-        </ul>
+  <h2>5. Your responsibilities</h2>
+  <ul>
+    <li>You are responsible for any decisions you take based on suggestions from the app or the AI coach.</li>
+    <li>You will use the app only for lawful purposes.</li>
+    <li>You will not attempt to misuse the AI coach to produce content that violates Apple's App Store guidelines, applicable law, or the rights of any third party.</li>
+    <li>You are at least 13 years old, or the minimum age required in your jurisdiction to enter into these Terms. The app is not directed at children under 13.</li>
+  </ul>
 
-        <h2>7. User Conduct</h2>
-        <p>You agree not to:</p>
-        <ul>
-            <li>Use the App for any unlawful purpose.</li>
-            <li>Attempt to reverse engineer, decompile, or disassemble the App.</li>
-            <li>Interfere with or disrupt the App's servers or networks.</li>
-            <li>Use the App to harass, threaten, or harm others.</li>
-            <li>Share or distribute content generated by the App in a way that violates others' rights.</li>
-        </ul>
+  <h2>6. No account</h2>
+  <p>LockedIn does not have user accounts. All your data lives on your device. You can erase it at any time via Settings → DATA → Delete All Data, or by uninstalling the app.</p>
 
-        <h2>8. User Responsibilities</h2>
-        <p>You are solely responsible for:</p>
-        <ul>
-            <li>The accuracy and completeness of any information you provide to the App.</li>
-            <li>Any actions you take based on AI coaching suggestions.</li>
-            <li>Maintaining the confidentiality of your account credentials.</li>
-            <li>Ensuring that your use of the App complies with all applicable laws and regulations.</li>
-        </ul>
+  <h2>7. In-app purchases</h2>
+  <p>The current version of LockedIn does not offer in-app purchases. If this changes in a future version of the app, you will be informed inside the app before any charge.</p>
 
-        <h2>9. Intellectual Property</h2>
-        <p>All content, features, and functionality of the App &mdash; including but not limited to text, graphics, logos, icons, software, and AI-generated content &mdash; are owned by or licensed to Dmitry Prozorovskyi and are protected by copyright, trademark, and other intellectual property laws.</p>
+  <h2>8. Service availability</h2>
+  <p>The AI coach depends on third-party services (Supabase, OpenRouter, Anthropic) and on network connectivity. We do not guarantee that the AI coach will be available at all times, or that responses will be delivered promptly. The local habit, plan, and streak features work without internet access.</p>
 
-        <h2>10. Data and Privacy</h2>
-        <p>Your use of the App is also governed by our <a href="https://xicenn.github.io/lockedin-legal/privacy-policy.html">Privacy Policy</a>. Most data is stored locally on your device. AI chat messages are processed through third-party AI services. Please review our Privacy Policy for complete details on data handling.</p>
+  <h2>9. Disclaimers and limitation of liability</h2>
+  <p>The app and the AI coach are provided <strong>"as is" and "as available"</strong>, without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose, accuracy, or non-infringement.</p>
+  <p>To the maximum extent permitted by law, we are not liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits, revenues, data, or goodwill arising out of or in connection with your use of the app. Our aggregate liability for any claim related to the app will not exceed the greater of (a) the amount you paid to use the app in the twelve months before the claim arose, or (b) US$10.</p>
 
-        <h2>11. Disclaimer of Warranties</h2>
-        <p>THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.</p>
+  <h2>10. Changes to the Service</h2>
+  <p>We may change, suspend, or discontinue the app or any part of it at any time. We may update these Terms; material changes will be reflected by changing the "Effective" date at the top, and continued use of the app constitutes acceptance.</p>
 
-        <h2>12. Limitation of Liability</h2>
-        <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, LOCKEDIN AND ITS DEVELOPER SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS OR REVENUES, WHETHER INCURRED DIRECTLY OR INDIRECTLY.</p>
+  <h2>11. Governing law</h2>
+  <p>These Terms are governed by the laws of the jurisdiction in which the developer operates, without regard to conflict-of-laws principles. If you are a consumer, you may also have rights under your local law that these Terms do not override.</p>
 
-        <h2>13. Indemnification</h2>
-        <p>You agree to indemnify and hold harmless Dmitry Prozorovskyi from any claims, damages, losses, liabilities, and expenses arising out of or related to your use of the App or violation of these Terms.</p>
+  <h2>12. Contact</h2>
+  <p>Email: <a href="mailto:lockedin.support@proton.me">lockedin.support@proton.me</a></p>
 
-        <h2>14. Termination</h2>
-        <p>We reserve the right to suspend or terminate your access to the App at any time, with or without cause, and with or without notice. Upon termination, all licenses granted to you will immediately cease.</p>
-
-        <h2>15. Changes to Terms</h2>
-        <p>We may update these Terms from time to time. Continued use of the App after changes constitutes acceptance of the modified Terms. We will indicate the date of the last revision at the top of this page.</p>
-
-        <h2>16. Governing Law</h2>
-        <p>These Terms shall be governed by and construed in accordance with the laws applicable in the developer's jurisdiction, without regard to conflict of law principles.</p>
-
-        <h2>17. Contact</h2>
-        <p>If you have questions about these Terms, contact us at:</p>
-        <p><a href="mailto:prozrv777@gmail.com">prozrv777@gmail.com</a></p>
-    </div>
+  <footer>© LockedIn. These Terms apply to the LockedIn iOS app.</footer>
+</div>
 </body>
 </html>

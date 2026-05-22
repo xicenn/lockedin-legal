@@ -86,7 +86,7 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border
   <p>LockedIn has no user-account system. You don't sign up, you don't log in, you don't give us an email address. There is no profile of you on any server we run.</p>
 
   <h2>Data stored on your device</h2>
-  <p>The following data is stored locally on your iPhone using Apple's SwiftData and an iOS App Group container. It does not leave your device unless you explicitly type it into the in-app AI chat:</p>
+  <p>The following data is stored locally on your iPhone using Apple's SwiftData and an iOS App Group container. Most of this information is stored locally on your device. Certain information may leave your device only in the limited cases described below: when you choose to use AI features, when AI-generated notification text is requested, and through anonymous product analytics.</p>
   <ul>
     <li>Habits you create (name, icon, schedule).</li>
     <li>Habit completions, streaks, and totals.</li>
@@ -127,7 +127,7 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border
     <li>The analytics distinct identifier used by PostHog is an anonymous UUID generated and stored on your device. It is <strong>not</strong> the iOS IDFA or IDFV, and it is not used to track you across other apps or websites.</li>
     <li>We do not call PostHog's <code>identify()</code> API; no email, phone number, or other personal identifier is associated with the anonymous distinct id.</li>
     <li>Crash reporting and session replay are <strong>not</strong> enabled in this build. The PostHog SDK ships with crash auto-capture disabled by default, and LockedIn does not override that.</li>
-    <li>This build of LockedIn does <strong>not</strong> currently provide an in-app toggle to disable analytics. You can opt out by uninstalling the app or by blocking outgoing connections to PostHog at the OS / network level. We may add an in-app analytics toggle in a future version.</li>
+    <li>LockedIn currently does not offer an in-app analytics toggle. Analytics is anonymous, not linked to your identity, and not used for tracking.</li>
     <li>See <a href="https://posthog.com/privacy">posthog.com/privacy</a> for PostHog's own policy.</li>
   </ul>
 
@@ -179,7 +179,7 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border
     <li><strong>Uninstall</strong> — removing LockedIn from your iPhone removes all locally stored data permanently.</li>
     <li><strong>Notifications</strong> — disable in iOS Settings → Notifications → LockedIn.</li>
     <li><strong>Stop using AI chat</strong> — simply do not send messages, or tap <strong>"Not Now"</strong> on the AI consent sheet. The app keeps working as a local habit / plan / streak tracker without sending anything to the backend.</li>
-    <li><strong>Opt out of analytics</strong> — there is no in-app toggle in this build; uninstalling the app or blocking PostHog at the network level are the available options.</li>
+    <li><strong>Analytics</strong> — LockedIn currently does not offer an in-app analytics toggle. See the Anonymous product analytics section above for what is collected and how it is used.</li>
   </ul>
 
   <h2>Changes to this policy</h2>

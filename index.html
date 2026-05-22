@@ -69,7 +69,7 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border
 <div class="wrap">
   <header>
     <h1>Privacy Policy</h1>
-    <div class="meta">LockedIn iOS app · Effective 2026-05-15</div>
+    <div class="meta">LockedIn iOS app · Effective 2026-05-21</div>
     <nav>
       <a aria-current="page">Privacy</a>
       <a href="terms.html">Terms</a>
@@ -77,10 +77,10 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border
     </nav>
   </header>
 
-  <p>LockedIn ("the app", "we") is a productivity and habit-coaching iOS app. This page explains what data the app handles and how. The short version: <strong>almost everything stays on your device.</strong></p>
+  <p>LockedIn ("the app", "we") is a productivity and habit-coaching iOS app. This page explains what data the app handles and how. The short version: <strong>most of your app data stays on your device</strong>, with two exceptions described below — AI chat traffic, and anonymous usage analytics.</p>
 
   <h2>Who runs LockedIn</h2>
-  <p>LockedIn is operated by the developer of the app. For privacy questions, contact us at <a href="mailto:lockedin.support@proton.me">lockedin.support@proton.me</a>.</p>
+  <p>LockedIn is operated by the developer of the app. For privacy questions, contact us at <a href="mailto:prozrv777@gmail.com">prozrv777@gmail.com</a>.</p>
 
   <h2>No account, no login</h2>
   <p>LockedIn has no user-account system. You don't sign up, you don't log in, you don't give us an email address. There is no profile of you on any server we run.</p>
@@ -94,63 +94,99 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border
     <li>Chat messages with the in-app AI coach (your messages and the coach's replies).</li>
     <li>Your chosen coach intensity (Tough / Savage / Brutal).</li>
     <li>Notification preferences (which reminders you enabled, at what times).</li>
-    <li>App-state preferences (which list view mode you prefer, onboarding completion, etc.).</li>
+    <li>App-state preferences (which list view mode you prefer, onboarding completion, AI-consent state, etc.).</li>
   </ul>
   <p>You can erase all of the above at any time inside the app: <strong>Settings → DATA → Delete All Data</strong> (two-tap confirmation). The data is removed from local storage and all scheduled notifications are cancelled.</p>
 
-  <h2>Data sent to a server</h2>
-  <p>When you send a message to the in-app AI coach, the following is transmitted over HTTPS to our backend:</p>
+  <h2>AI Coach — explicit consent before first use</h2>
+  <p>The first time you tap the in-app AI Coach, the AI-Planner voice overlay, or the Apple Watch AI Planner, the app shows a consent sheet titled <strong>"Your Coach Is AI"</strong> that explains how AI replies are generated. No AI request leaves your device until you tap <strong>"Use AI Coach"</strong>. If you tap <strong>"Not Now"</strong>, no AI request is made; the local habit, plan, and streak features continue to work without it. The Coach chat header also shows the subtitle <strong>"AI Coach · Claude via OpenRouter"</strong> so the AI nature is always visible.</p>
+
+  <h2>Data sent to a server for AI replies</h2>
+  <p>When you send a message to the AI coach (after granting consent), the following is transmitted over HTTPS to our backend:</p>
   <ul>
     <li>The text of your message.</li>
     <li>Recent conversation context: the previous chat history of the current thread, up to 20 messages.</li>
-    <li>Lightweight context so the coach can respond meaningfully: your current streak, today's habits and completion count, missed habits, your chosen coach intensity, today's plans, this week's plans, the time of day.</li>
+    <li>Lightweight context so the coach can respond meaningfully: your current streak, today's habits and completion count, missed habits, your chosen coach intensity, today's plans, this week's plans, the time of day, your IANA timezone, and your mentor stage.</li>
   </ul>
-  <p>This data is needed for the AI coach to produce a useful, personalised reply. <strong>It is not stored on our backend.</strong> The backend is a stateless Supabase Edge Function: it forwards your request to a third-party AI provider, streams the reply back, and does not retain the message after the response is delivered.</p>
+  <p>This data is needed for the AI coach to produce a useful, personalised reply. <strong>LockedIn does not create user accounts or intentionally store chat history on its own servers. Your messages and recent context are processed through Supabase, OpenRouter, and Anthropic Claude to generate responses.</strong> Standard infrastructure logs at our providers (timestamps, request metadata, IP addresses) may exist as part of normal platform operation; see each provider's policy for their retention practices.</p>
 
-  <h2>Third-party services used to deliver AI replies</h2>
-  <p>To produce AI responses, the backend uses these services. None of them receive a user identifier from LockedIn — only the message content and the lightweight context listed above.</p>
+  <h2>Notifications — AI-generated text via the same chain</h2>
+  <p>The motivational and accountability notifications (Morning Kick, Evening Roast, Re-engagement, Plan Late, Streak Alert, Missed Habit, etc.) are scheduled locally on your iPhone, but the <em>text content</em> of each notification is generated by an AI model the same way as Coach replies: the app sends a small context payload (your streak, plan/habit counts, time of day, day of week, personality mode) over HTTPS to a Supabase Edge Function, which forwards to OpenRouter and then to Anthropic Claude. The resulting short message is shown in the local notification.</p>
+
+  <h2>Third-party services used to deliver AI features</h2>
+  <p>To produce AI Coach responses and AI-generated notification text, the backend uses these services. None of them receive a personally identifying user identifier from LockedIn — only the message content and the lightweight context listed above.</p>
   <ul>
-    <li><strong>Supabase</strong> — hosts the stateless Edge Function that proxies your request. Supabase may log standard request metadata (timestamps, IPs) as part of normal infrastructure operations. See <a href="https://supabase.com/privacy">supabase.com/privacy</a>.</li>
+    <li><strong>Supabase</strong> — hosts the Edge Functions (chat and notifications) that proxy your request. Supabase may log standard request metadata (timestamps, IPs) as part of normal infrastructure operations. See <a href="https://supabase.com/privacy">supabase.com/privacy</a>.</li>
     <li><strong>OpenRouter</strong> — the AI gateway used to route the request. See <a href="https://openrouter.ai/privacy">openrouter.ai/privacy</a>.</li>
     <li><strong>Anthropic</strong> — the underlying AI-model provider (Claude). See <a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a>.</li>
   </ul>
-  <p>For the daily motivational notification text (Morning Kick / Evening Roast), the app's backend also calls Anthropic directly to generate a short notification message. The same principle applies: lightweight context only, no user identifier, not stored on our backend.</p>
+
+  <h2>Anonymous product analytics — PostHog</h2>
+  <p>LockedIn uses <strong>PostHog</strong> to collect anonymous product/usage analytics that help us understand how the app is used and where it can be improved. PostHog is enabled by default in this build of LockedIn.</p>
+  <ul>
+    <li>The analytics distinct identifier used by PostHog is an anonymous UUID generated and stored on your device. It is <strong>not</strong> the iOS IDFA or IDFV, and it is not used to track you across other apps or websites.</li>
+    <li>We do not call PostHog's <code>identify()</code> API; no email, phone number, or other personal identifier is associated with the anonymous distinct id.</li>
+    <li>Crash reporting and session replay are <strong>not</strong> enabled in this build. The PostHog SDK ships with crash auto-capture disabled by default, and LockedIn does not override that.</li>
+    <li>This build of LockedIn does <strong>not</strong> currently provide an in-app toggle to disable analytics. You can opt out by uninstalling the app or by blocking outgoing connections to PostHog at the OS / network level. We may add an in-app analytics toggle in a future version.</li>
+    <li>See <a href="https://posthog.com/privacy">posthog.com/privacy</a> for PostHog's own policy.</li>
+  </ul>
+
+  <h2>Other linked SDKs in this build</h2>
+  <ul>
+    <li><strong>RevenueCat</strong> — bundled for future subscription support but is <strong>inactive in v1.0</strong>. <code>Purchases.configure(...)</code> is not called, no paywall or purchase UI is reachable, and no purchase data is sent to RevenueCat in this version.</li>
+    <li><strong>PLCrashReporter</strong> — bundled as a transitive dependency of PostHog. LockedIn does <strong>not</strong> enable crash reporting in v1.0 and does not configure PLCrashReporter.</li>
+  </ul>
 
   <h2>What we do NOT collect</h2>
   <ul>
-    <li>No analytics SDKs of any kind.</li>
-    <li>No advertising identifiers, no IDFA, no App Tracking Transparency prompts.</li>
-    <li>No location, microphone, camera, contacts, calendar, photos, HealthKit, Bluetooth, or motion data.</li>
-    <li>No third-party tracking pixels or ad networks.</li>
-    <li>No selling of personal data to anyone, for any purpose.</li>
-    <li>No remote push notifications — notifications are scheduled locally on your iPhone.</li>
+    <li>No advertising identifiers, no IDFA, no SKAdNetwork, no App Tracking Transparency framework calls.</li>
+    <li>No location, HealthKit, contacts, calendar, photos, Bluetooth, or motion-and-fitness data.</li>
+    <li>No remote push notifications — notifications are scheduled locally on your iPhone (with the text content generated as described above).</li>
+    <li>No third-party advertising SDKs, no tracking pixels, no ad networks.</li>
+    <li>We do not sell personal data to anyone, for any purpose.</li>
   </ul>
 
   <h2>iOS permissions the app may request</h2>
   <ul>
-    <li><strong>Local notifications</strong> — to deliver the daily Morning Kick, Evening Roast, plan reminders, and habit reminders. You can decline this during onboarding and continue using the app, and you can change it at any time in iOS Settings → Notifications → LockedIn.</li>
+    <li><strong>Local notifications</strong> — to deliver the daily Morning Kick, Evening Roast, plan reminders, and habit reminders. You can decline this during onboarding and continue using the app, and you can change it later in iOS Settings → Notifications → LockedIn.</li>
+    <li><strong>Microphone</strong> — to record audio for the in-app Voice Plan feature (you describe a plan out loud, the app transcribes it). The microphone is only activated while you actively hold the voice button.</li>
+    <li><strong>Speech Recognition</strong> — to transcribe your microphone input into text using Apple's Speech framework. Recent Apple Speech APIs may perform recognition on-device on supported hardware; portions of recognition may also be performed by Apple's servers depending on iOS version and device — refer to Apple's own privacy documentation for details.</li>
+    <li><strong>Camera (audio framework requirement)</strong> — Apple's <code>AVCaptureSession</code> framework requires <code>NSCameraUsageDescription</code> to be declared even when the session is configured for audio only. LockedIn declares this string for the voice-input flow but <strong>does not access the camera</strong>, does not record video, and does not capture any image data.</li>
   </ul>
-  <p>No other system permissions are requested.</p>
+
+  <h2>Report a response (AI replies)</h2>
+  <p>If any AI response from the Coach feels offensive, unsafe, factually wrong, or inappropriate, you can long-press the AI message in the chat to open a context menu and tap <strong>Report response</strong>. This opens the iOS Mail composer pre-filled with the thread id, message id, timestamp, app version, and the truncated text of the response, addressed to <a href="mailto:prozrv777@gmail.com">prozrv777@gmail.com</a>. You can review and edit the email before sending.</p>
+
+  <h2>Crisis safety</h2>
+  <p>If the AI Coach receives a message containing a crisis phrase (English or Russian) that suggests self-harm or suicidal ideation, our server-side pre-filter intercepts the message <strong>before</strong> it reaches the AI model and returns a calm, non-judgmental, non-diagnostic response routing you to:</p>
+  <ul>
+    <li>United States — 988 Suicide &amp; Crisis Lifeline (call or text); Text HOME to 741741 (Crisis Text Line).</li>
+    <li>United Kingdom &amp; Ireland — 116 123 (Samaritans).</li>
+    <li>Australia — 13 11 14 (Lifeline).</li>
+    <li>Outside these regions, please contact your local emergency services.</li>
+  </ul>
+  <p>The same numbers are always available offline inside the app at <strong>Settings → Help → Crisis Resources</strong>. LockedIn is not a substitute for professional medical or mental-health care.</p>
 
   <h2>Children's privacy</h2>
   <p>LockedIn is not directed at children under 13. We do not knowingly collect personal information from children. If you believe a child has used the app, you can erase all local data via Settings → DATA → Delete All Data.</p>
 
   <h2>Security</h2>
-  <p>Data on your device is protected by iOS device-level encryption when the device is locked. Network requests to the backend use HTTPS / TLS. We follow standard industry practice for transit security and rely on Supabase, OpenRouter, and Anthropic for their respective platform-level security guarantees.</p>
+  <p>Data on your device is protected by iOS device-level encryption when the device is locked. Network requests to the backend use HTTPS / TLS. We follow standard industry practice for transit security and rely on Supabase, OpenRouter, Anthropic, and PostHog for their respective platform-level security guarantees.</p>
 
   <h2>Your choices</h2>
   <ul>
     <li><strong>Delete All Data</strong> — Settings → DATA → Delete All Data. Wipes all local data and returns you to onboarding.</li>
     <li><strong>Uninstall</strong> — removing LockedIn from your iPhone removes all locally stored data permanently.</li>
     <li><strong>Notifications</strong> — disable in iOS Settings → Notifications → LockedIn.</li>
-    <li><strong>Stop using AI chat</strong> — simply do not send messages. The app keeps working as a local habit / plan / streak tracker without sending anything to the backend.</li>
+    <li><strong>Stop using AI chat</strong> — simply do not send messages, or tap <strong>"Not Now"</strong> on the AI consent sheet. The app keeps working as a local habit / plan / streak tracker without sending anything to the backend.</li>
+    <li><strong>Opt out of analytics</strong> — there is no in-app toggle in this build; uninstalling the app or blocking PostHog at the network level are the available options.</li>
   </ul>
 
   <h2>Changes to this policy</h2>
   <p>If we update this policy, we'll change the "Effective" date at the top. Material changes will also be noted in the App Review notes for the next version of the app on the App Store.</p>
 
   <h2>Contact</h2>
-  <p>Email: <a href="mailto:lockedin.support@proton.me">lockedin.support@proton.me</a></p>
+  <p>Email: <a href="mailto:prozrv777@gmail.com">prozrv777@gmail.com</a></p>
 
   <footer>© LockedIn. This Privacy Policy applies to the LockedIn iOS app.</footer>
 </div>

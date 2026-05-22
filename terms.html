@@ -76,7 +76,7 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border
 <div class="wrap">
   <header>
     <h1>Terms of Service</h1>
-    <div class="meta">LockedIn iOS app · Effective 2026-05-15</div>
+    <div class="meta">LockedIn iOS app · Effective 2026-05-21</div>
     <nav>
       <a href="index.html">Privacy</a>
       <a aria-current="page">Terms</a>
@@ -102,14 +102,15 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border
   </div>
 
   <h2>3. The AI coach</h2>
-  <p>The in-app AI coach is a large-language-model-based assistant. It is intentionally direct and may use confrontational or strongly motivational language depending on the intensity level you choose during onboarding: <strong>Tough</strong>, <strong>Savage</strong>, or <strong>Brutal</strong>. You can change the intensity level or stop using the chat at any time in Settings.</p>
+  <p>The in-app AI coach is a large-language-model-based assistant powered by Anthropic's Claude model, routed via OpenRouter and a Supabase Edge Function. It is intentionally direct and may use confrontational or strongly motivational language depending on the intensity level you choose during onboarding: <strong>Tough</strong>, <strong>Savage</strong>, or <strong>Brutal</strong>. The default intensity is Tough. You can change the intensity level or stop using the chat at any time in Settings.</p>
   <p>Important notes about the AI:</p>
   <ul>
+    <li><strong>Explicit consent before first use.</strong> The first time you tap the in-app AI Coach, the AI-Planner voice overlay, or the Apple Watch AI Planner, a consent sheet explains how AI replies are generated. No AI request is sent until you tap "Use AI Coach". If you tap "Not Now", no request is made.</li>
     <li><strong>It may be wrong.</strong> AI-generated responses can be inaccurate, incomplete, out of date, or inappropriate. Treat all AI output as opinion, not fact.</li>
     <li><strong>It is not advice from a professional.</strong> Do not rely on the AI for medical, psychological, legal, financial, or safety decisions.</li>
     <li><strong>It can create or edit data inside the app.</strong> When you ask the coach to add a habit or plan, the coach may make those changes locally on your device. You can review, edit, or delete anything it created.</li>
-    <li><strong>It does not remember you outside the app.</strong> The backend that delivers the AI reply is stateless. There is no profile or memory of you stored on any server we run.</li>
-    <li><strong>You can report content.</strong> Long-press any AI message inside the chat to open a "Report Content" option that emails our support address with the message you want to flag.</li>
+    <li><strong>LockedIn does not create user accounts.</strong> LockedIn does not intentionally store chat history on its own servers. Your messages and recent context are processed through Supabase, OpenRouter, and Anthropic Claude to generate responses. Standard infrastructure logs (timestamps, request metadata, IPs) may exist at our providers per their own retention policies.</li>
+    <li><strong>You can report a response.</strong> Long-press any AI message inside the chat to open a context menu and tap <strong>Report response</strong>. Your mail client will open with the message details pre-filled so you can send it to our support address.</li>
   </ul>
 
   <h2>4. No emergency use</h2>
@@ -130,7 +131,7 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border
   <p>The current version of LockedIn does not offer in-app purchases. If this changes in a future version of the app, you will be informed inside the app before any charge.</p>
 
   <h2>8. Service availability</h2>
-  <p>The AI coach depends on third-party services (Supabase, OpenRouter, Anthropic) and on network connectivity. We do not guarantee that the AI coach will be available at all times, or that responses will be delivered promptly. The local habit, plan, and streak features work without internet access.</p>
+  <p>The AI coach and the AI-generated text of motivational notifications both depend on third-party services (Supabase, OpenRouter, Anthropic) and on network connectivity. We do not guarantee that the AI coach will be available at all times, or that responses will be delivered promptly. The local habit, plan, and streak features work without internet access; notifications are scheduled locally even when the AI text generation is temporarily unavailable.</p>
 
   <h2>9. Disclaimers and limitation of liability</h2>
   <p>The app and the AI coach are provided <strong>"as is" and "as available"</strong>, without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose, accuracy, or non-infringement.</p>
@@ -143,7 +144,7 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border
   <p>These Terms are governed by the laws of the jurisdiction in which the developer operates, without regard to conflict-of-laws principles. If you are a consumer, you may also have rights under your local law that these Terms do not override.</p>
 
   <h2>12. Contact</h2>
-  <p>Email: <a href="mailto:lockedin.support@proton.me">lockedin.support@proton.me</a></p>
+  <p>Email: <a href="mailto:prozrv777@gmail.com">prozrv777@gmail.com</a></p>
 
   <footer>© LockedIn. These Terms apply to the LockedIn iOS app.</footer>
 </div>

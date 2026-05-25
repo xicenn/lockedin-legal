@@ -69,7 +69,7 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border
 <div class="wrap">
   <header>
     <h1>Privacy Policy</h1>
-    <div class="meta">LockedIn iOS app · Effective 2026-05-21</div>
+    <div class="meta">LockedIn iOS app · Effective 2026-05-25</div>
     <nav>
       <a aria-current="page">Privacy</a>
       <a href="terms.html">Terms</a>
@@ -77,7 +77,7 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border
     </nav>
   </header>
 
-  <p>LockedIn ("the app", "we") is a productivity and habit-coaching iOS app. This page explains what data the app handles and how. The short version: <strong>most of your app data stays on your device</strong>, with two exceptions described below — AI chat traffic, and anonymous usage analytics.</p>
+  <p>LockedIn ("the app", "we") is a productivity and habit-coaching iOS app. This page explains what data the app handles and how. The short version: <strong>most of your app data stays on your device</strong>, with two exceptions described below — AI chat traffic, and subscription / entitlement processing for optional premium features.</p>
 
   <h2>Who runs LockedIn</h2>
   <p>LockedIn is operated by the developer of the app. For privacy questions, contact us at <a href="mailto:prozrv777@gmail.com">prozrv777@gmail.com</a>.</p>
@@ -86,7 +86,7 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border
   <p>LockedIn has no user-account system. You don't sign up, you don't log in, you don't give us an email address. There is no profile of you on any server we run.</p>
 
   <h2>Data stored on your device</h2>
-  <p>The following data is stored locally on your iPhone using Apple's SwiftData and an iOS App Group container. Most of this information is stored locally on your device. Certain information may leave your device only in the limited cases described below: when you choose to use AI features, when AI-generated notification text is requested, and through anonymous product analytics.</p>
+  <p>The following data is stored locally on your iPhone using Apple's SwiftData and an iOS App Group container. Most of this information is stored locally on your device. Certain information may leave your device only in the limited cases described below: when you choose to use AI features, when AI-generated notification text is requested, and when you choose to purchase or restore a LockedIn Premium subscription.</p>
   <ul>
     <li>Habits you create (name, icon, schedule).</li>
     <li>Habit completions, streaks, and totals.</li>
@@ -121,20 +121,14 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border
     <li><strong>Anthropic</strong> — the underlying AI-model provider (Claude). See <a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a>.</li>
   </ul>
 
-  <h2>Anonymous product analytics — PostHog</h2>
-  <p>LockedIn uses <strong>PostHog</strong> to collect anonymous product/usage analytics that help us understand how the app is used and where it can be improved. PostHog is enabled by default in this build of LockedIn.</p>
+  <h2>Subscriptions and entitlement management — RevenueCat</h2>
+  <p>LockedIn offers optional auto-renewable subscriptions ("LockedIn Premium") that unlock additional features inside the app. Apple processes the payment through your Apple ID; <strong>RevenueCat</strong> is used to determine which premium entitlement is currently active for your install and to handle the standard restore-purchases flow. RevenueCat does not process the payment itself.</p>
   <ul>
-    <li>The analytics distinct identifier used by PostHog is an anonymous UUID generated and stored on your device. It is <strong>not</strong> the iOS IDFA or IDFV, and it is not used to track you across other apps or websites.</li>
-    <li>We do not call PostHog's <code>identify()</code> API; no email, phone number, or other personal identifier is associated with the anonymous distinct id.</li>
-    <li>Crash reporting and session replay are <strong>not</strong> enabled in this build. The PostHog SDK ships with crash auto-capture disabled by default, and LockedIn does not override that.</li>
-    <li>LockedIn currently does not offer an in-app analytics toggle. Analytics is anonymous, not linked to your identity, and not used for tracking.</li>
-    <li>See <a href="https://posthog.com/privacy">posthog.com/privacy</a> for PostHog's own policy.</li>
-  </ul>
-
-  <h2>Other linked SDKs in this build</h2>
-  <ul>
-    <li><strong>RevenueCat</strong> — bundled for future subscription support but is <strong>inactive in v1.0</strong>. <code>Purchases.configure(...)</code> is not called, no paywall or purchase UI is reachable, and no purchase data is sent to RevenueCat in this version.</li>
-    <li><strong>PLCrashReporter</strong> — bundled as a transitive dependency of PostHog. LockedIn does <strong>not</strong> enable crash reporting in v1.0 and does not configure PLCrashReporter.</li>
+    <li>RevenueCat is configured in <strong>anonymous mode</strong>. LockedIn does not call <code>Purchases.shared.logIn(...)</code>, does not pass a custom App User ID, and does not set email, display name, phone number, or any subscriber attribute. The App User ID used by this app is an anonymous UUID generated by RevenueCat on first launch and is not linked to your identity.</li>
+    <li>RevenueCat receives standard purchase-event metadata from the App Store (product identifier, purchase / renewal / cancellation events, country code, store receipt) so the app can determine whether the <code>premium</code> entitlement is active.</li>
+    <li>Restore purchases is available from inside the in-app paywall and uses your existing Apple ID receipt; no LockedIn account is required.</li>
+    <li>LockedIn does <strong>not</strong> enable RevenueCat's experiments, attribution, or advertising-identifier integrations. No IDFA is collected and no <em>App Tracking Transparency</em> prompt is shown.</li>
+    <li>See <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a> for RevenueCat's own policy.</li>
   </ul>
 
   <h2>What we do NOT collect</h2>
@@ -171,7 +165,7 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border
   <p>LockedIn is not directed at children under 13. We do not knowingly collect personal information from children. If you believe a child has used the app, you can erase all local data via Settings → DATA → Delete All Data.</p>
 
   <h2>Security</h2>
-  <p>Data on your device is protected by iOS device-level encryption when the device is locked. Network requests to the backend use HTTPS / TLS. We follow standard industry practice for transit security and rely on Supabase, OpenRouter, Anthropic, and PostHog for their respective platform-level security guarantees.</p>
+  <p>Data on your device is protected by iOS device-level encryption when the device is locked. Network requests to the backend use HTTPS / TLS. We follow standard industry practice for transit security and rely on Apple, Supabase, OpenRouter, Anthropic, and RevenueCat for their respective platform-level security guarantees.</p>
 
   <h2>Your choices</h2>
   <ul>
@@ -179,7 +173,7 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border
     <li><strong>Uninstall</strong> — removing LockedIn from your iPhone removes all locally stored data permanently.</li>
     <li><strong>Notifications</strong> — disable in iOS Settings → Notifications → LockedIn.</li>
     <li><strong>Stop using AI chat</strong> — simply do not send messages, or tap <strong>"Not Now"</strong> on the AI consent sheet. The app keeps working as a local habit / plan / streak tracker without sending anything to the backend.</li>
-    <li><strong>Analytics</strong> — LockedIn currently does not offer an in-app analytics toggle. See the Anonymous product analytics section above for what is collected and how it is used.</li>
+    <li><strong>Manage or cancel a subscription</strong> — open <strong>iOS Settings → your Apple ID → Subscriptions</strong> (or <strong>App Store → your profile → Subscriptions</strong>) to view, change, pause, or cancel any LockedIn subscription. Cancelling at least 24 hours before the end of the current billing period prevents the next auto-renewal. Cancelling does not delete locally stored habit / plan / chat data — use <strong>Delete All Data</strong> above for that.</li>
   </ul>
 
   <h2>Changes to this policy</h2>

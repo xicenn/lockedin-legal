@@ -76,7 +76,7 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border
 <div class="wrap">
   <header>
     <h1>Terms of Service</h1>
-    <div class="meta">LockedIn iOS app · Effective 2026-05-21</div>
+    <div class="meta">LockedIn iOS app · Effective 2026-05-25</div>
     <nav>
       <a href="index.html">Privacy</a>
       <a aria-current="page">Terms</a>
@@ -125,10 +125,22 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border
   </ul>
 
   <h2>6. No account</h2>
-  <p>LockedIn does not have user accounts. Your plans, habits, on-device chat history, streaks, and settings are stored locally on your device. AI requests and anonymous product analytics are processed as disclosed in the Privacy Policy. You can erase the locally stored data at any time via Settings → DATA → Delete All Data, or by uninstalling the app.</p>
+  <p>LockedIn does not have user accounts. Your plans, habits, on-device chat history, streaks, and settings are stored locally on your device. AI requests and subscription / entitlement processing are handled as disclosed in the Privacy Policy. You can erase the locally stored data at any time via Settings → DATA → Delete All Data, or by uninstalling the app.</p>
 
-  <h2>7. In-app purchases</h2>
-  <p>The current version of LockedIn does not offer in-app purchases. If this changes in a future version of the app, you will be informed inside the app before any charge.</p>
+  <h2>7. Subscriptions and in-app purchases</h2>
+  <p>LockedIn offers optional auto-renewable subscriptions ("LockedIn Premium") that unlock additional features inside the app. Purchase, renewal, refund, and cancellation are handled by Apple through your Apple ID via the App Store. RevenueCat is used to determine which premium entitlement is currently active for your install; RevenueCat does not process the payment itself.</p>
+  <p>Currently offered subscriptions:</p>
+  <ul>
+    <li><strong>LockedIn Premium Monthly</strong> — recurring monthly subscription, billed at the price displayed in the app at the time of purchase (US storefront base price: $9.99 / month). No introductory offer.</li>
+    <li><strong>LockedIn Premium Annual</strong> — recurring annual subscription, billed at the price displayed in the app at the time of purchase (US storefront base price: $59.99 / year). Eligible new subscribers may receive a <strong>3-day free trial</strong>; eligibility is determined by Apple based on your Apple ID's prior subscription history.</li>
+  </ul>
+  <p>Both subscriptions provide the same <code>premium</code> entitlement and differ only in billing cadence.</p>
+  <p><strong>Auto-renewal.</strong> Subscriptions automatically renew at the end of each billing period at the then-current price unless cancelled at least 24 hours before the end of the current period. Your Apple ID is charged at the start of each renewal.</p>
+  <p><strong>Manage or cancel.</strong> You can view, change, pause, or cancel any active subscription at any time in <strong>iOS Settings → your Apple ID → Subscriptions</strong>, or in <strong>App Store → your profile → Subscriptions</strong>. Cancelling a subscription stops the next renewal; you continue to have access to the premium entitlement until the end of the current billing period.</p>
+  <p><strong>Free trial.</strong> If you start a subscription that includes a free trial and you do not cancel before the end of the trial, the subscription converts to a paid renewal at the regular price. You can cancel during the trial through the same Manage Subscriptions path above.</p>
+  <p><strong>Restore.</strong> If you reinstall the app or sign in with the same Apple ID on a new device, you can restore an existing subscription from inside the in-app paywall. No LockedIn account is needed.</p>
+  <p><strong>Refunds.</strong> Refund requests for subscriptions purchased through the App Store are processed by Apple and are subject to Apple's own refund policies. You can request a refund from <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a> or from your iOS purchase history.</p>
+  <p>The features unlocked by Premium are subject to change. We will not retroactively remove access to features already paid for in the current billing period.</p>
 
   <h2>8. Service availability</h2>
   <p>The AI coach and the AI-generated text of motivational notifications both depend on third-party services (Supabase, OpenRouter, Anthropic) and on network connectivity. We do not guarantee that the AI coach will be available at all times, or that responses will be delivered promptly. The local habit, plan, and streak features work without internet access; notifications are scheduled locally even when the AI text generation is temporarily unavailable.</p>
